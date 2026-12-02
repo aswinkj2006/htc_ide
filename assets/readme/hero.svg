@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" fill="none">
+  <title>Hunt the Code IDE — Browser Debugging Competition Platform</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F1115" />
+      <stop offset="100%" stop-color="#1A1D26" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8A2BE2" />
+      <stop offset="100%" stop-color="#00D2FF" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="420" rx="24" fill="url(#bg)" />
+  <rect x="1" y="1" width="1198" height="418" rx="23" stroke="#2D3343" stroke-width="2" />
+
+  <!-- Left: Identity & Value -->
+  <g transform="translate(64, 68)">
+    <rect x="0" y="0" width="276" height="36" rx="18" fill="#1E2128" stroke="#8A2BE2" stroke-width="1.5" />
+    <text x="138" y="24" text-anchor="middle" fill="#00D2FF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="700">ONLINE DEBUGGING JUDGE</text>
+
+    <text x="0" y="114" fill="url(#accent)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="56" font-weight="800" letter-spacing="-1">Hunt the Code</text>
+
+    <text x="0" y="164" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22" font-weight="400">Browser-based debugging IDE with Ace Editor,</text>
+    <text x="0" y="194" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22" font-weight="400">Godbolt execution, and Supabase Round 1/2 sync.</text>
+
+    <g transform="translate(0, 236)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="600">
+      <rect x="0" y="0" width="144" height="38" rx="10" fill="#1E2128" stroke="#8A2BE2" stroke-width="1.5" />
+      <text x="72" y="25" text-anchor="middle" fill="#C084FC">Ace Editor</text>
+
+      <rect x="158" y="0" width="152" height="38" rx="10" fill="#1E2128" stroke="#00D2FF" stroke-width="1.5" />
+      <text x="234" y="25" text-anchor="middle" fill="#67E8F9">C++ · Java · Py</text>
+
+      <rect x="324" y="0" width="144" height="38" rx="10" fill="#1E2128" stroke="#2ED573" stroke-width="1.5" />
+      <text x="396" y="25" text-anchor="middle" fill="#6EE7B7">Supabase</text>
+    </g>
+  </g>
+
+  <!-- Right: Code Judge Card -->
+  <g transform="translate(656, 48)">
+    <rect x="0" y="0" width="480" height="324" rx="20" fill="#161920" stroke="#2D3343" stroke-width="2" />
+    <text x="28" y="40" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="700">HTC-XXXXXX-YY · ROUND 1 &amp; 2</text>
+    <line x1="0" y1="60" x2="480" y2="60" stroke="#2D3343" stroke-width="1.5" />
+
+    <g transform="translate(28, 88)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18">
+      <text x="0" y="20" fill="#67E8F9">// Buggy snippet loaded in Ace</text>
+      <text x="0" y="54" fill="#E2E8F0">1  def solve(nums):</text>
+      <text x="0" y="86" fill="#FFA502">2    # Fix logic &amp; run via Godbolt</text>
+      <text x="0" y="118" fill="#2ED573">3    return expected_output</text>
+    </g>
+
+    <line x1="0" y1="268" x2="480" y2="268" stroke="#2D3343" stroke-width="1.5" />
+    <text x="28" y="302" fill="#00D2FF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="600">5s global polling · Round 2 qualifier lobby</text>
+  </g>
+</svg>
